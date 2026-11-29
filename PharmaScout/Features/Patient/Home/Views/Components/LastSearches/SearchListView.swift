@@ -15,7 +15,7 @@ struct SearchListView: View {
     
     var body: some View {
         VStack {
-            MoreSectionHeaderView(title: "Recent searchs", onActionTapped: onSeeAllTapped)
+            MoreSectionHeaderView(title: "Recent searches", onActionTapped: onSeeAllTapped)
             
             list
         }

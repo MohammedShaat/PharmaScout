@@ -54,7 +54,7 @@ struct PharmacyAnalyticsView: View {
                 requestStatisticCard(
                     label: "Answered as available",
                     count: pharmacySearchAnalytics.totalDrugsAnsweredAvailable,
-                    total: pharmacySearchAnalytics.totalDrugsRequested,
+                    total: pharmacySearchAnalytics.totalDrugsAnswered,
                     of: "answered"
                 )
             }

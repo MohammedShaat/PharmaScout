@@ -52,7 +52,7 @@ struct SearchSummaryView: View {
                     Label("\(search.radiusMeters.formattedDistance) radius", systemImage: "circle.circle")
                     Spacer()
                     Label(
-                        search.createdAt.formatted(date: .abbreviated, time: .omitted),
+                        search.createdAt.formattedDateTime,
                         systemImage: "calendar"
                     )
                 }

@@ -85,7 +85,7 @@ struct PharmacyDetailScreen: View {
     
     private var workingHoursSection: some View {
         VStack(spacing: DesignSystem.Spacing.small) {
-            Text("Wokring hours")
+            Text("Working hours")
                 .font(.title3)
                 .fontWeight(.heavy)
                 .foregroundStyle(.theme.textPrimary)

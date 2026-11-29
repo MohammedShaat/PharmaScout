@@ -32,7 +32,7 @@ struct DashboardPendingInquiryView: View {
                     Spacer()
                     // Arrow
                     HStack(spacing: DesignSystem.Spacing.small) {
-                        Text("Respone")
+                        Text("Respond")
                         Image(systemName: "arrow.right")
                     }
                     .font(.subheadline)

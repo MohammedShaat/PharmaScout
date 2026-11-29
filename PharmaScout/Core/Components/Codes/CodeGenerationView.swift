@@ -66,7 +66,7 @@ struct CodeGenerationView: View {
                         .fontWeight(.bold)
                     
                     VStack(spacing: DesignSystem.Spacing.xSmall) {
-                        Label("Expireson on", systemImage: "clock")
+                        Label("Expires on", systemImage: "clock")
                             .foregroundStyle(.theme.textSecondary)
                         
                         Text(invitationCode.expiresAt.formattedDateTime)

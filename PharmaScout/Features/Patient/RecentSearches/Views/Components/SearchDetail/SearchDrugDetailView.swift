@@ -23,10 +23,10 @@ struct SearchDrugDetailView: View {
                     .fontWeight(.heavy)
                 
                 VStack(alignment: .leading, spacing: DesignSystem.Spacing.xSmall) {
-                    Text("Form: \(searchDrugDetail.drugFormulation.strength)")
-                    Text("Route: \(searchDrugDetail.drugFormulation.route)")
+                    formulationRow(title: "Strength", value: searchDrugDetail.drugFormulation.strength)
+                    formulationRow(title: "Form", value: searchDrugDetail.drugFormulation.form)
+                    formulationRow(title: "Route", value: searchDrugDetail.drugFormulation.route)
                 }
-                .foregroundStyle(.theme.textSecondary)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             
@@ -87,6 +87,14 @@ struct SearchDrugDetailView: View {
         }
         .padding(DesignSystem.Spacing.large)
         .roundedBackground()
+    }
+    
+    private func formulationRow(title: String, value: String) -> some View {
+        Text("\(title): ")
+            .foregroundStyle(.theme.textSecondary)
+        +
+        Text(value)
+            .foregroundStyle(.theme.staleGray)
     }
 }
 
